@@ -1,0 +1,2582 @@
+﻿[ +549 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +1 ms] executing: [C:\Flutterdev\sdk\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +128 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2025-12-11 11:50:07 -0500
+[  +16 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +54 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[   +2 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +63 ms] Skipping pub get: version match.
+[ +114 ms] Found plugin google_sign_in at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +6 ms] Found plugin google_sign_in_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[  +11 ms] Found plugin google_sign_in_ios at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.4\
+[   +4 ms] Found plugin google_sign_in_android at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\
+[   +5 ms] Found plugin firebase_core at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.3.0\
+[   +5 ms] Found plugin firebase_core_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.3.1\
+[   +5 ms] Found plugin firebase_auth at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.3\
+[   +3 ms] Found plugin firebase_auth_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.1\
+[ +101 ms] Found plugin google_sign_in at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +2 ms] Found plugin google_sign_in_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[   +8 ms] Found plugin google_sign_in_ios at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.4\
+[   +3 ms] Found plugin google_sign_in_android at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\
+[   +2 ms] Found plugin firebase_core at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.3.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.3.1\
+[   +4 ms] Found plugin firebase_auth at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.3\
+[   +2 ms] Found plugin firebase_auth_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.1\
+[  +18 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +45 ms] Found plugin google_sign_in at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +1 ms] Found plugin google_sign_in_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.0\
+[   +5 ms] Found plugin google_sign_in_ios at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.2.4\
+[   +1 ms] Found plugin google_sign_in_android at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\
+[   +1 ms] Found plugin firebase_core at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.3.0\
+[   +2 ms] Found plugin firebase_core_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.3.1\
+[   +4 ms] Found plugin firebase_auth at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.3\
+[   +2 ms] Found plugin firebase_auth_web at C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.1\
+[   +7 ms] Generating C:\Flutterdev\projects\StudySpark\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +5 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +3 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[  +81 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +245 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.7" 2025-04-15
+           OpenJDK Runtime Environment (build 21.0.7+-13880790-b1038.58)
+           OpenJDK 64-Bit Server VM (build 21.0.7+-13880790-b1038.58, mixed mode)
+[  +21 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[ +170 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[        ] openjdk 21.0.7 2025-04-15
+           OpenJDK Runtime Environment (build 21.0.7+-13880790-b1038.58)
+           OpenJDK 64-Bit Server VM (build 21.0.7+-13880790-b1038.58, mixed mode)
+[   +1 ms] Version of Java is different than impacted version, no migration attempted.
+[   +6 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[   +4 ms] Using gradle from C:\Flutterdev\projects\StudySpark\android\gradlew.bat.
+[   +9 ms] LocalFile: 'C:\Flutterdev\projects\StudySpark\android\build.gradle' doesn't provide an AGP version. Checking settings.
+[   +1 ms] LocalFile: 'C:\Flutterdev\projects\StudySpark\android\settings.gradle' provides AGP version: 8.11.1
+[  +11 ms] Running Gradle task 'assembleRelease'...
+[   +1 ms] executing: [C:\Flutterdev\projects\StudySpark\android/] C:\Flutterdev\projects\StudySpark\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm,android-arm64,android-x64 -Ptarget=lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzguNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZjZmZjE1MjlmZA==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MTUyN2FlMGVjNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC40 -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=true assembleRelease
+[+1151 ms] Initialized native services in: C:\Users\HP\.gradle\native
+[   +1 ms] Initialized jansi services in: C:\Users\HP\.gradle\native
+[ +640 ms] The client will now receive all logging from the daemon (pid: 43188). The daemon log file: C:\Users\HP\.gradle\daemon\8.14\daemon-43188.out.log
+[        ] Starting 9th build in daemon [uptime: 1 hrs 55 mins 42.91 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 8 GiB, non-heap usage: 7% of 4 GiB]
+[        ] Using 8 worker leases.
+[   +3 ms] Now considering [C:\Flutterdev\projects\StudySpark\android, C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+[        ] Watching the file system is configured to be enabled if available
+[        ] File system watching is active
+[        ] Starting Build
+[  +86 ms] Now considering [C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle, C:\Flutterdev\projects\StudySpark\android] as hierarchies to watch
+[ +205 ms] > Configure project :gradle
+[        ] Evaluating project ':gradle' using build file 'C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[        ] Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+[        ] Resolved plugin [id: 'org.gradle.groovy']
+[        ] Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.2.0']
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+[        ] kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[        ] file or directory 'C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\java', not found
+[        ] Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+[        ] Resolved plugin [id: 'com.android.application', version: '8.11.1', apply: false]
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.2.20', apply: false]
+[        ] Resolved plugin [id: 'com.google.gms.google-services', version: '4.4.0', apply: false]
+[        ] Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :gradle:compileKotlin (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:compileKotlin (Thread[#915,Execution worker,5,main]) started.
+[ +194 ms] > Task :gradle:compileKotlin UP-TO-DATE
+[        ] Caching disabled for task ':gradle:compileKotlin' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:compileKotlin' as it is up-to-date.
+[        ] Resolve mutations for :gradle:compileJava (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:compileJava (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:compileJava NO-SOURCE
+[        ] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:pluginDescriptors (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:pluginDescriptors (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:pluginDescriptors UP-TO-DATE
+[        ] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[        ] Resolve mutations for :gradle:processResources (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:processResources (Thread[#915,Execution worker,5,main]) started.
+[   +1 ms] > Task :gradle:processResources UP-TO-DATE
+[        ] Caching disabled for task ':gradle:processResources' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:classes (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[#915,Execution worker,5,main]) started.
+[        ] :gradle:jar (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :gradle:jar UP-TO-DATE
+[        ] Caching disabled for task ':gradle:jar' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:jar' as it is up-to-date.
+[ +192 ms] Settings evaluated using settings file 'C:\Flutterdev\projects\StudySpark\android\settings.gradle'.
+[        ] Projects loaded. Root project using build file 'C:\Flutterdev\projects\StudySpark\android\build.gradle'.
+[        ] Included projects: [root project 'android', project ':app', project ':firebase_auth', project ':firebase_core', project ':google_sign_in_android']
+[ +293 ms] > Configure project :app
+[        ] Evaluating project ':app' using build file 'C:\Flutterdev\projects\StudySpark\android\app\build.gradle'.
+[        ] Resolved plugin [id: 'com.android.application']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+[        ] Resolved plugin [id: 'com.google.gms.google-services']
+[        ] Using default execution profile
+[        ] Build 39c8b757-41e5-4a18-8190-26b6d9dcddad is started
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[   +7 ms] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[   +2 ms] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[   +1 ms] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[   +2 ms] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[   +1 ms] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+[        ] C/C++: android.ndkPath from module build.gradle is not set
+[        ] C/C++: ndk.dir in local.properties is not set
+[        ] C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+[        ] C/C++: sdkFolder is C:\Users\HP\AppData\Local\Android\sdk
+[        ] > Configure project :
+[        ] Evaluating root project 'android' using build file 'C:\Flutterdev\projects\StudySpark\android\build.gradle'.
+[  +42 ms] > Configure project :firebase_auth
+[        ] Evaluating project ':firebase_auth' using build file 'C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.1.3\android\build.gradle'.
+[        ] Using default execution profile
+[ +108 ms] > Configure project :firebase_core
+[        ] Evaluating project ':firebase_core' using build file 'C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.3.0\android\build.gradle'.
+[        ] Using default execution profile
+[ +290 ms] > Configure project :google_sign_in_android
+[        ] Evaluating project ':google_sign_in_android' using build file 'C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android\build.gradle'.
+[        ] Using default execution profile
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[        ] Warning: The plugin google_sign_in_android requires Android SDK version 36 or higher.
+[        ] For more information about build configuration, see https://flutter.dev/to/review-gradle-config.
+flutter : [   +1 ms] Your 
+project is configured to 
+compile against Android SDK 
+34, but the following 
+plugin(s) require to be 
+compiled against a higher 
+Android SDK version:
+At line:1 char:1
++ flutter build apk 
+--verbose 2>&1 | Out-File 
+-FilePath "build_output.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo           
+   : NotSpecified: ([   +1   
+  ms] Your...id SDK versio   
+ n::String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+[   +3 ms] - 
+google_sign_in_android 
+compiles against Android SDK 
+36
+[        ] Fix this issue by 
+compiling against the 
+highest Android SDK version 
+(they are backward 
+compatible).
+[        ] Add the following 
+to C:\Flutterdev\projects\Stu
+dySpark\android\app\build.gra
+dle:
+[        ]     android {
+[        ]         
+compileSdk = 36
+[        ]         ...
+[        ]     }
+[        ] All projects evaluated.
+[        ] Task name matched 'assembleRelease'
+[        ] Selected primary task 'assembleRelease' from project :
+[ +302 ms] Tasks to be executed: [task ':app:ReleaseMinSdkCheck', task ':app:compileFlutterBuildRelease', task ':app:packJniLibsflutterBuildRelease', task ':app:preBuild', task ':app:preReleaseBuild', task ':app:configureCMakeRelease[arm64-v8a]', task ':app:buildCMakeRelease[arm64-v8a]', task ':app:configureCMakeRelease[armeabi-v7a]', task ':app:buildCMakeRelease[armeabi-v7a]', task ':app:configureCMakeRelease[x86_64]', task ':app:buildCMakeRelease[x86_64]', task ':app:mergeReleaseJniLibFolders', task ':firebase_auth:preBuild', task ':firebase_auth:preReleaseBuild', task ':firebase_auth:mergeReleaseJniLibFolders', task ':firebase_auth:mergeReleaseNativeLibs', task ':firebase_auth:copyReleaseJniLibsProjectOnly', task ':firebase_core:preBuild', task ':firebase_core:preReleaseBuild', task ':firebase_core:mergeReleaseJniLibFolders', task ':firebase_core:mergeReleaseNativeLibs', task ':firebase_core:copyReleaseJniLibsProjectOnly', task ':google_sign_in_android:preBuild', task ':google_sign_in_android:preReleaseBuild', task ':google_sign_in_android:mergeReleaseJniLibFolders', task ':google_sign_in_android:mergeReleaseNativeLibs', task ':google_sign_in_android:copyReleaseJniLibsProjectOnly', task ':app:mergeReleaseNativeLibs', task ':app:stripReleaseDebugSymbols', task ':app:extractReleaseNativeSymbolTables', task ':app:mergeReleaseNativeDebugMetadata', task ':firebase_auth:generateReleaseBuildConfig', task ':firebase_auth:generateReleaseResValues', task ':firebase_auth:generateReleaseResources', task ':firebase_auth:packageReleaseResources', task ':firebase_auth:parseReleaseLocalResources', task ':firebase_auth:generateReleaseRFile', task ':firebase_auth:javaPreCompileRelease', task ':firebase_core:generateReleaseBuildConfig', task ':firebase_core:generateReleaseResValues', task ':firebase_core:generateReleaseResources', task ':firebase_core:packageReleaseResources', task ':firebase_core:parseReleaseLocalResources', task ':firebase_core:generateReleaseRFile', task ':firebase_core:javaPreCompileRelease', task ':firebase_core:compileReleaseJavaWithJavac', task ':firebase_core:bundleLibCompileToJarRelease', task ':firebase_auth:compileReleaseJavaWithJavac', task ':firebase_auth:mergeReleaseGeneratedProguardFiles', task ':firebase_auth:exportReleaseConsumerProguardFiles', task ':firebase_core:mergeReleaseGeneratedProguardFiles', task ':firebase_core:exportReleaseConsumerProguardFiles', task ':google_sign_in_android:checkKotlinGradlePluginConfigurationErrors', task ':google_sign_in_android:generateReleaseResValues', task ':google_sign_in_android:generateReleaseResources', task ':google_sign_in_android:packageReleaseResources', task ':google_sign_in_android:parseReleaseLocalResources', task ':google_sign_in_android:generateReleaseRFile', task ':google_sign_in_android:compileReleaseKotlin', task ':google_sign_in_android:javaPreCompileRelease', task ':google_sign_in_android:compileReleaseJavaWithJavac', task ':google_sign_in_android:mergeReleaseGeneratedProguardFiles', task ':google_sign_in_android:exportReleaseConsumerProguardFiles', task ':app:buildKotlinToolingMetadata', task ':app:checkReleaseDuplicateClasses', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':firebase_auth:writeReleaseAarMetadata', task ':firebase_core:writeReleaseAarMetadata', task ':google_sign_in_android:writeReleaseAarMetadata', task ':app:checkReleaseAarMetadata', task ':app:cleanMergeReleaseAssets', task ':app:mergeReleaseShaders', task ':app:compileReleaseShaders', task ':app:generateReleaseAssets', task ':firebase_auth:mergeReleaseShaders', task ':firebase_auth:compileReleaseShaders', task ':firebase_auth:generateReleaseAssets', task ':firebase_auth:mergeReleaseAssets', task ':firebase_core:mergeReleaseShaders', task ':firebase_core:compileReleaseShaders', task ':firebase_core:generateReleaseAssets', task ':firebase_core:mergeReleaseAssets', task ':google_sign_in_android:mergeReleaseShaders', task ':google_sign_in_android:compileReleaseShaders', task ':google_sign_in_android:generateReleaseAssets', task ':google_sign_in_android:mergeReleaseAssets', task ':app:mergeReleaseAssets', task ':app:copyFlutterAssetsRelease', task ':app:generateReleaseResValues', task ':app:processReleaseGoogleServices', task ':app:mapReleaseSourceSetPaths', task ':app:generateReleaseResources', task ':app:mergeReleaseResources', task ':app:packageReleaseResources', task ':app:parseReleaseLocalResources', task ':app:createReleaseCompatibleScreenManifests', task ':app:extractDeepLinksRelease', task ':firebase_auth:extractDeepLinksRelease', task ':firebase_auth:processReleaseManifest', task ':firebase_core:extractDeepLinksRelease', task ':firebase_core:processReleaseManifest', task ':google_sign_in_android:extractDeepLinksRelease', task ':google_sign_in_android:processReleaseManifest', task ':app:processReleaseMainManifest', task ':app:outputReleaseAppLinkSettings', task ':app:processReleaseManifest', task ':app:processReleaseManifestForPackage', task ':app:processReleaseResources', task ':firebase_auth:bundleLibCompileToJarRelease', task ':google_sign_in_android:bundleLibCompileToJarRelease', task ':app:compileReleaseKotlin', task ':app:javaPreCompileRelease', task ':app:compileReleaseJavaWithJavac', task ':firebase_auth:prepareReleaseArtProfile', task ':firebase_core:prepareReleaseArtProfile', task ':google_sign_in_android:prepareReleaseArtProfile', task ':app:mergeReleaseArtProfile', task ':firebase_auth:bundleLibRuntimeToJarRelease', task ':firebase_core:bundleLibRuntimeToJarRelease', task ':google_sign_in_android:bundleLibRuntimeToJarRelease', task ':app:expandReleaseArtProfileWildcards', task ':app:extractProguardFiles', task ':app:mergeReleaseGeneratedProguardFiles', task ':app:processReleaseJavaRes', task ':firebase_auth:processReleaseJavaRes', task ':firebase_core:processReleaseJavaRes', task ':google_sign_in_android:processReleaseJavaRes', task ':app:mergeReleaseJavaResource', task ':app:mergeReleaseStartupProfile', task ':app:minifyReleaseWithR8', task ':app:compileReleaseArtProfile', task ':app:compressReleaseAssets', task ':app:extractReleaseVersionControlInfo', task ':firebase_auth:createFullJarRelease', task ':firebase_auth:extractProguardFiles', task ':firebase_core:createFullJarRelease', task ':firebase_core:extractProguardFiles', task ':firebase_core:generateReleaseLintModel', task ':firebase_core:prepareLintJarForPublish', task ':firebase_auth:generateReleaseLintModel', task ':firebase_auth:prepareLintJarForPublish', task ':google_sign_in_android:createFullJarRelease', task ':google_sign_in_android:extractProguardFiles', task ':google_sign_in_android:generateReleaseLintModel', task ':google_sign_in_android:prepareLintJarForPublish', task ':app:generateReleaseLintVitalReportModel', task ':firebase_auth:stripReleaseDebugSymbols', task ':firebase_auth:copyReleaseJniLibsProjectAndLocalJars', task ':firebase_auth:extractDeepLinksForAarRelease', task ':firebase_auth:extractReleaseAnnotations', task ':firebase_auth:mergeReleaseConsumerProguardFiles', task ':firebase_auth:mergeReleaseJavaResource', task ':firebase_auth:syncReleaseLibJars', task ':firebase_auth:bundleReleaseLocalLintAar', task ':firebase_core:stripReleaseDebugSymbols', task ':firebase_core:copyReleaseJniLibsProjectAndLocalJars', task ':firebase_core:extractDeepLinksForAarRelease', task ':firebase_core:extractReleaseAnnotations', task ':firebase_core:mergeReleaseConsumerProguardFiles', task ':firebase_core:mergeReleaseJavaResource', task ':firebase_core:syncReleaseLibJars', task ':firebase_core:bundleReleaseLocalLintAar', task ':google_sign_in_android:stripReleaseDebugSymbols', task ':google_sign_in_android:copyReleaseJniLibsProjectAndLocalJars', task ':google_sign_in_android:extractDeepLinksForAarRelease', task ':google_sign_in_android:extractReleaseAnnotations', task ':google_sign_in_android:mergeReleaseConsumerProguardFiles', task ':google_sign_in_android:mergeReleaseJavaResource', task ':google_sign_in_android:syncReleaseLibJars', task ':google_sign_in_android:bundleReleaseLocalLintAar', task ':firebase_core:writeReleaseLintModelMetadata', task ':firebase_auth:lintVitalAnalyzeRelease', task ':firebase_auth:writeReleaseLintModelMetadata', task ':firebase_core:lintVitalAnalyzeRelease', task ':google_sign_in_android:lintVitalAnalyzeRelease', task ':google_sign_in_android:writeReleaseLintModelMetadata', task ':app:lintVitalAnalyzeRelease', task ':firebase_auth:generateReleaseLintVitalModel', task ':firebase_core:generateReleaseLintVitalModel', task ':google_sign_in_android:generateReleaseLintVitalModel', task ':app:lintVitalReportRelease', task ':app:lintVitalRelease', task ':app:convertShrunkResourcesToBinaryRelease', task ':app:optimizeReleaseResources', task ':app:collectReleaseDependencies', task ':app:sdkReleaseDependencyData', task ':app:validateSigningRelease', task ':app:writeReleaseAppMetadata', task ':app:writeReleaseSigningConfigVersions', task ':app:packageRelease', task ':app:createReleaseApkListingFileRedirect', task ':app:assembleRelease', task ':firebase_auth:bundleReleaseAar', task ':firebase_auth:mapReleaseSourceSetPaths', task ':firebase_auth:mergeReleaseResources', task ':firebase_core:compileReleaseLibraryResources', task ':firebase_auth:verifyReleaseResources', task ':firebase_auth:assembleRelease', task ':firebase_core:bundleReleaseAar', task ':firebase_core:mapReleaseSourceSetPaths', task ':firebase_core:mergeReleaseResources', task ':firebase_core:verifyReleaseResources', task ':firebase_core:assembleRelease', task ':google_sign_in_android:bundleReleaseAar', task ':google_sign_in_android:mapReleaseSourceSetPaths', task ':google_sign_in_android:mergeReleaseResources', task ':google_sign_in_android:verifyReleaseResources', task ':google_sign_in_android:assembleRelease']
+[   +1 ms] Tasks that were excluded: []
+[        ] work action Parameters of FilterShrinkerRulesTransform (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] work action Parameters of ExtractAarTransform (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] work action Parameters of ExtractAarTransform (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] Resolve mutations for :app:ReleaseMinSdkCheck (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:ReleaseMinSdkCheck (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:ReleaseMinSdkCheck
+[        ] Caching disabled for task ':app:ReleaseMinSdkCheck' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:ReleaseMinSdkCheck' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[        ] Resolve mutations for :app:compileFlutterBuildRelease (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:compileFlutterBuildRelease (Thread[#920,Execution worker Thread 6,5,main]) started.
+[+1986 ms] > Task :app:compileFlutterBuildRelease
+[        ] Caching disabled for task ':app:compileFlutterBuildRelease' because:
+[        ]   Build cache is disabled
+[        ]   Caching has not been enabled for the task
+[        ] Task ':app:compileFlutterBuildRelease' is not up-to-date because:
+[        ]   Value of input property 'verbose' has changed for task ':app:compileFlutterBuildRelease'
+[        ] Starting process 'command 'C:\Flutterdev\sdk\flutter\bin\flutter.bat''. Working directory: C:\Flutterdev\projects\StudySpark Command: C:\Flutterdev\sdk\flutter\bin\flutter.bat --verbose assemble --no-version-check --depfile C:\Flutterdev\projects\StudySpark\build\app\intermediates\flutter\release/flutter_build.d --output C:\Flutterdev\projects\StudySpark\build\app\intermediates\flutter\release -dTargetFile=lib\main.dart -dTargetPlatform=android -dBuildMode=release -dTrackWidgetCreation=true -dTreeShakeIcons=true --DartDefines=RkxVVFRFUl9WRVJTSU9OPTMuMzguNQ==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049ZjZmZjE1MjlmZA==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049MTUyN2FlMGVjNQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC40 -dFlavor= -dAndroidArchs=android-arm android-arm64 android-x64 -dMinSdkVersion=24 android_aot_bundle_release_android-arm android_aot_bundle_release_android-arm64 android_aot_bundle_release_android-x64
+[        ] Successfully started process 'command 'C:\Flutterdev\sdk\flutter\bin\flutter.bat''
+[+1005 ms] [ +537 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [   +1 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [   +2 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +19 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [   +3 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +84 ms] [ +104 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[  +92 ms] [   +4 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] [        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[        ] [  +44 ms] Initializing file store
+[        ] [  +18 ms] Done initializing file store
+[ +198 ms] [ +172 ms] Skipping target: gen_dart_plugin_registrant
+[        ] [   +3 ms] Skipping target: dart_build
+[        ] [        ] Skipping target: gen_localizations
+[        ] [   +3 ms] Skipping target: install_code_assets
+[ +607 ms] [ +631 ms] Skipping target: kernel_snapshot_program
+[  +93 ms] [  +40 ms] Skipping target: android_aot_release_android-arm
+[        ] [  +55 ms] Skipping target: aot_android_asset_bundle
+[  +92 ms] [  +39 ms] Skipping target: android_aot_release_android-arm64
+[        ] [  +38 ms] Skipping target: android_aot_release_android-x64
+[        ] [  +40 ms] Skipping target: android_aot_bundle_release_android-arm
+[ +108 ms] [  +41 ms] Skipping target: android_aot_bundle_release_android-arm64
+[        ] [  +33 ms] Skipping target: android_aot_bundle_release_android-x64
+[        ] [        ] Skipping target: _composite
+[        ] [        ] Persisting file store
+[        ] [  +16 ms] Done persisting file store
+[        ] [  +14 ms] build succeeded.
+[  +92 ms] [  +10 ms] "flutter assemble" took 1,342ms.
+[ +109 ms] [  +96 ms] Running 1 shutdown hook
+[        ] [   +1 ms] Shutdown hooks complete
+[ +188 ms] [ +262 ms] exiting with code 0
+[ +107 ms] Resolve mutations for :app:packJniLibsflutterBuildRelease (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:packJniLibsflutterBuildRelease (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:packJniLibsflutterBuildRelease UP-TO-DATE
+[        ] Caching disabled for task ':app:packJniLibsflutterBuildRelease' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':app:packJniLibsflutterBuildRelease' as it is up-to-date.
+[        ] Resolve mutations for :app:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:preBuild UP-TO-DATE
+[        ] Skipping task ':app:preBuild' as it has no actions.
+[        ] Resolve mutations for :app:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:preReleaseBuild UP-TO-DATE
+[        ] Skipping task ':app:preReleaseBuild' as it has no actions.
+[        ] Resolve mutations for :app:configureCMakeRelease[arm64-v8a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:configureCMakeRelease[arm64-v8a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:configureCMakeRelease[arm64-v8a]
+[        ] Caching disabled for task ':app:configureCMakeRelease[arm64-v8a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeRelease[arm64-v8a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Start JSON generation. Platform version: 24 min SDK version: arm64-v8a
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : JSON 'C:\Flutterdev\projects\StudySpark\build\.cxx\release\1k5q372d\arm64-v8a\android_gradle_build.json' was up-to-date
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : JSON generation completed without problems
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Writing build model to C:\Flutterdev\projects\StudySpark\build\app\intermediates\cxx\release\1k5q372d\logs\arm64-v8a\build_model.json
+[        ] Resolve mutations for :app:buildCMakeRelease[arm64-v8a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:buildCMakeRelease[arm64-v8a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:buildCMakeRelease[arm64-v8a]
+[        ] Caching disabled for task ':app:buildCMakeRelease[arm64-v8a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeRelease[arm64-v8a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:configureCMakeRelease[armeabi-v7a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:configureCMakeRelease[armeabi-v7a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[  +80 ms] > Task :app:configureCMakeRelease[armeabi-v7a]
+[        ] Caching disabled for task ':app:configureCMakeRelease[armeabi-v7a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeRelease[armeabi-v7a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Start JSON generation. Platform version: 24 min SDK version: armeabi-v7a
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON 'C:\Flutterdev\projects\StudySpark\build\.cxx\release\1k5q372d\armeabi-v7a\android_gradle_build.json' was up-to-date
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON generation completed without problems
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Writing build model to C:\Flutterdev\projects\StudySpark\build\app\intermediates\cxx\release\1k5q372d\logs\armeabi-v7a\build_model.json
+[        ] Resolve mutations for :app:buildCMakeRelease[armeabi-v7a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:buildCMakeRelease[armeabi-v7a] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:buildCMakeRelease[armeabi-v7a]
+[        ] Caching disabled for task ':app:buildCMakeRelease[armeabi-v7a]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeRelease[armeabi-v7a]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:configureCMakeRelease[x86_64] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:configureCMakeRelease[x86_64] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:configureCMakeRelease[x86_64]
+[        ] Caching disabled for task ':app:configureCMakeRelease[x86_64]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:configureCMakeRelease[x86_64]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Start JSON generation. Platform version: 24 min SDK version: x86_64
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON 'C:\Flutterdev\projects\StudySpark\build\.cxx\release\1k5q372d\x86_64\android_gradle_build.json' was up-to-date
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON generation completed without problems
+[        ] C/C++: C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Writing build model to C:\Flutterdev\projects\StudySpark\build\app\intermediates\cxx\release\1k5q372d\logs\x86_64\build_model.json
+[        ] Resolve mutations for :app:buildCMakeRelease[x86_64] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:buildCMakeRelease[x86_64] (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:buildCMakeRelease[x86_64]
+[        ] Caching disabled for task ':app:buildCMakeRelease[x86_64]' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:buildCMakeRelease[x86_64]' is not up-to-date because:
+[        ]   Task.upToDateWhen is false.
+[        ] C/C++: starting build
+[        ] C/C++: reading expected JSONs
+[        ] C/C++: done reading expected JSONs
+[        ] C/C++: executing build commands for targets that produce .so files or executables
+[        ] C/C++: evaluate miniconfig
+[        ] C/C++: no libraries
+[        ] Resolve mutations for :app:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :app:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':app:mergeReleaseJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_auth:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_auth:preBuild UP-TO-DATE
+[        ] Skipping task ':firebase_auth:preBuild' as it has no actions.
+[        ] Resolve mutations for :firebase_auth:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_auth:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_auth:preReleaseBuild UP-TO-DATE
+[        ] Skipping task ':firebase_auth:preReleaseBuild' as it has no actions.
+[        ] Resolve mutations for :firebase_auth:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_auth:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_auth:mergeReleaseJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_auth:mergeReleaseJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:mergeReleaseNativeLibs (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_auth:mergeReleaseNativeLibs (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_auth:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':firebase_auth:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :firebase_auth:copyReleaseJniLibsProjectOnly (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_auth:copyReleaseJniLibsProjectOnly (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_auth:copyReleaseJniLibsProjectOnly UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_auth:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+[        ] work action resolve jni (project :firebase_auth) (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] Resolve mutations for :firebase_core:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_core:preBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_core:preBuild UP-TO-DATE
+[        ] Skipping task ':firebase_core:preBuild' as it has no actions.
+[        ] Resolve mutations for :firebase_core:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_core:preReleaseBuild (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_core:preReleaseBuild UP-TO-DATE
+[        ] Skipping task ':firebase_core:preReleaseBuild' as it has no actions.
+[        ] Resolve mutations for :firebase_core:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_core:mergeReleaseJniLibFolders (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_core:mergeReleaseJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_core:mergeReleaseJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:mergeReleaseNativeLibs (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_core:mergeReleaseNativeLibs (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] > Task :firebase_core:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':firebase_core:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[  +76 ms] Resolve mutations for :firebase_core:copyReleaseJniLibsProjectOnly (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_core:copyReleaseJniLibsProjectOnly (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_core:copyReleaseJniLibsProjectOnly UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_core:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+[        ] work action resolve jni (project :firebase_core) (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] Resolve mutations for :google_sign_in_android:preBuild (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :google_sign_in_android:preBuild (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :google_sign_in_android:preBuild UP-TO-DATE
+[        ] Skipping task ':google_sign_in_android:preBuild' as it has no actions.
+[        ] Resolve mutations for :google_sign_in_android:preReleaseBuild (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :google_sign_in_android:preReleaseBuild (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :google_sign_in_android:preReleaseBuild UP-TO-DATE
+[        ] Skipping task ':google_sign_in_android:preReleaseBuild' as it has no actions.
+[        ] Resolve mutations for :google_sign_in_android:mergeReleaseJniLibFolders (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :google_sign_in_android:mergeReleaseJniLibFolders (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :google_sign_in_android:mergeReleaseJniLibFolders UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:mergeReleaseJniLibFolders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':google_sign_in_android:mergeReleaseJniLibFolders' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:mergeReleaseNativeLibs (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :google_sign_in_android:mergeReleaseNativeLibs (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :google_sign_in_android:mergeReleaseNativeLibs NO-SOURCE
+[        ] Skipping task ':google_sign_in_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+[        ] Resolve mutations for :google_sign_in_android:copyReleaseJniLibsProjectOnly (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :google_sign_in_android:copyReleaseJniLibsProjectOnly (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :google_sign_in_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:copyReleaseJniLibsProjectOnly' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':google_sign_in_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+[        ] work action resolve jni (project :google_sign_in_android) (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] Resolve mutations for :app:mergeReleaseNativeLibs (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :app:mergeReleaseNativeLibs (Thread[#921,Execution worker Thread 7,5,main]) started.
+[  +81 ms] > Task :app:mergeReleaseNativeLibs UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeReleaseNativeLibs' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:mergeReleaseNativeLibs' as it is up-to-date.
+[        ] Resolve mutations for :app:stripReleaseDebugSymbols (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :app:stripReleaseDebugSymbols (Thread[#921,Execution worker Thread 7,5,main]) started.
+[   +3 ms] > Task :app:stripReleaseDebugSymbols UP-TO-DATE
+[        ] Caching disabled for task ':app:stripReleaseDebugSymbols' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:stripReleaseDebugSymbols' as it is up-to-date.
+[        ] Resolve mutations for :app:extractReleaseNativeSymbolTables (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :app:extractReleaseNativeSymbolTables (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :app:extractReleaseNativeSymbolTables UP-TO-DATE
+[        ] Caching disabled for task ':app:extractReleaseNativeSymbolTables' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':app:extractReleaseNativeSymbolTables' as it is up-to-date.
+[        ] Resolve mutations for :app:mergeReleaseNativeDebugMetadata (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :app:mergeReleaseNativeDebugMetadata (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :app:mergeReleaseNativeDebugMetadata UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeReleaseNativeDebugMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:mergeReleaseNativeDebugMetadata' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:generateReleaseBuildConfig (Thread[#921,Execution worker Thread 7,5,main]) started.
+[   +1 ms] :firebase_auth:generateReleaseBuildConfig (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_auth:generateReleaseBuildConfig UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:generateReleaseBuildConfig' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:generateReleaseBuildConfig' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:generateReleaseResValues (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_auth:generateReleaseResValues (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_auth:generateReleaseResValues UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:generateReleaseResValues' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:generateReleaseResValues' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:generateReleaseResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_auth:generateReleaseResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_auth:generateReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:generateReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:generateReleaseResources' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:packageReleaseResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_auth:packageReleaseResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_auth:packageReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:packageReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:packageReleaseResources' as it is up-to-date.
+[        ] work action resolve packageReleaseResources (project :firebase_auth) (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] Resolve mutations for :firebase_auth:parseReleaseLocalResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_auth:parseReleaseLocalResources (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] > Task :firebase_auth:parseReleaseLocalResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:parseReleaseLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:parseReleaseLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:generateReleaseRFile (Thread[#921,Execution worker Thread 7,5,main]) started.
+[        ] :firebase_auth:generateReleaseRFile (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_auth:generateReleaseRFile UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:generateReleaseRFile' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:generateReleaseRFile' as it is up-to-date.
+[        ] work action resolve package-aware-r.txt (project :firebase_auth) (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] Resolve mutations for :firebase_auth:javaPreCompileRelease (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_auth:javaPreCompileRelease (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_auth:javaPreCompileRelease UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:javaPreCompileRelease' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:javaPreCompileRelease' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:generateReleaseBuildConfig (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:generateReleaseBuildConfig (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:generateReleaseBuildConfig UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:generateReleaseBuildConfig' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:generateReleaseBuildConfig' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:generateReleaseResValues (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:generateReleaseResValues (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:generateReleaseResValues UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:generateReleaseResValues' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:generateReleaseResValues' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:generateReleaseResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:generateReleaseResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[  +79 ms] > Task :firebase_core:generateReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:generateReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:generateReleaseResources' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:packageReleaseResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:packageReleaseResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:packageReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:packageReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:packageReleaseResources' as it is up-to-date.
+[        ] work action resolve packageReleaseResources (project :firebase_core) (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] Resolve mutations for :firebase_core:parseReleaseLocalResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:parseReleaseLocalResources (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:parseReleaseLocalResources UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:parseReleaseLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:parseReleaseLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:generateReleaseRFile (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_core:generateReleaseRFile (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_core:generateReleaseRFile UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:generateReleaseRFile' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:generateReleaseRFile' as it is up-to-date.
+[        ] work action resolve package-aware-r.txt (project :firebase_core) (Thread[#915,Execution worker,5,main]) started.
+[        ] Resolve mutations for :firebase_core:javaPreCompileRelease (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_core:javaPreCompileRelease (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_core:javaPreCompileRelease UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:javaPreCompileRelease' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:javaPreCompileRelease' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:compileReleaseJavaWithJavac (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_core:compileReleaseJavaWithJavac (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_core:compileReleaseJavaWithJavac UP-TO-DATE
+[        ] Custom actions are attached to task ':firebase_core:compileReleaseJavaWithJavac'.
+[        ] Caching disabled for task ':firebase_core:compileReleaseJavaWithJavac' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_core:compileReleaseJavaWithJavac' as it is up-to-date.
+[        ] No compile result for :firebase_core:compileReleaseJavaWithJavac
+[        ] No compile result for :firebase_core:compileReleaseJavaWithJavac
+[        ] No compile result for :firebase_core:compileReleaseJavaWithJavac
+[        ] Resolve mutations for :firebase_core:bundleLibCompileToJarRelease (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_core:bundleLibCompileToJarRelease (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_core:bundleLibCompileToJarRelease UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:bundleLibCompileToJarRelease' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_core:bundleLibCompileToJarRelease' as it is up-to-date.
+[        ] work action resolve classes.jar (project :firebase_core) (Thread[#915,Execution worker,5,main]) started.
+[        ] Resolve mutations for :firebase_auth:compileReleaseJavaWithJavac (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:compileReleaseJavaWithJavac (Thread[#915,Execution worker,5,main]) started.
+[  +74 ms] > Task :firebase_auth:compileReleaseJavaWithJavac UP-TO-DATE
+[        ] Custom actions are attached to task ':firebase_auth:compileReleaseJavaWithJavac'.
+[        ] Caching disabled for task ':firebase_auth:compileReleaseJavaWithJavac' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':firebase_auth:compileReleaseJavaWithJavac' as it is up-to-date.
+[        ] No compile result for :firebase_auth:compileReleaseJavaWithJavac
+[        ] No compile result for :firebase_auth:compileReleaseJavaWithJavac
+[        ] No compile result for :firebase_auth:compileReleaseJavaWithJavac
+[        ] Resolve mutations for :firebase_auth:mergeReleaseGeneratedProguardFiles (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:mergeReleaseGeneratedProguardFiles (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:mergeReleaseGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_auth:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:exportReleaseConsumerProguardFiles (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:exportReleaseConsumerProguardFiles (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:exportReleaseConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:exportReleaseConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_auth:exportReleaseConsumerProguardFiles' as it is up-to-date.
+[        ] work action resolve exportReleaseConsumerProguardFiles (project :firebase_auth) (Thread[#915,Execution worker,5,main]) started.
+[        ] FilterShrinkerRulesTransform (Thread[#915,Execution worker,5,main]) started.
+[        ] Resolve mutations for :firebase_core:mergeReleaseGeneratedProguardFiles (Thread[#920,Execution worker Thread 6,5,main]) started.
+[        ] :firebase_core:mergeReleaseGeneratedProguardFiles (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:mergeReleaseGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_core:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :firebase_core:exportReleaseConsumerProguardFiles (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :firebase_core:exportReleaseConsumerProguardFiles (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] > Task :firebase_core:exportReleaseConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:exportReleaseConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_core:exportReleaseConsumerProguardFiles' as it is up-to-date.
+[        ] work action resolve exportReleaseConsumerProguardFiles (project :firebase_core) (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] FilterShrinkerRulesTransform (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] Resolve mutations for :google_sign_in_android:checkKotlinGradlePluginConfigurationErrors (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:checkKotlinGradlePluginConfigurationErrors (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':google_sign_in_android:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :google_sign_in_android:generateReleaseResValues (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:generateReleaseResValues (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:generateReleaseResValues UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:generateReleaseResValues' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:generateReleaseResValues' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:generateReleaseResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:generateReleaseResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:generateReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:generateReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:generateReleaseResources' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:packageReleaseResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:packageReleaseResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:packageReleaseResources UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:packageReleaseResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:packageReleaseResources' as it is up-to-date.
+[        ] work action resolve packageReleaseResources (project :google_sign_in_android) (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :google_sign_in_android:parseReleaseLocalResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:parseReleaseLocalResources (Thread[#918,Execution worker Thread 4,5,main]) started.
+[  +77 ms] > Task :google_sign_in_android:parseReleaseLocalResources UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:parseReleaseLocalResources' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:parseReleaseLocalResources' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:generateReleaseRFile (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:generateReleaseRFile (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:generateReleaseRFile UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:generateReleaseRFile' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:generateReleaseRFile' as it is up-to-date.
+[        ] work action resolve package-aware-r.txt (project :google_sign_in_android) (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :google_sign_in_android:compileReleaseKotlin (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:compileReleaseKotlin (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:compileReleaseKotlin UP-TO-DATE
+[        ] Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :google_sign_in_android:compileDebugAndroidTestKotlin
+[        ] GradleBuildProject.Builder should not be accessed through AnalyticsConfiguratorService after AnalyticsService is created. Analytics information of this build might be incomplete.
+[        ] Caching disabled for task ':google_sign_in_android:compileReleaseKotlin' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:compileReleaseKotlin' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:javaPreCompileRelease (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:javaPreCompileRelease (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:javaPreCompileRelease UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:javaPreCompileRelease' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':google_sign_in_android:javaPreCompileRelease' as it is up-to-date.
+[        ] Resolve mutations for :google_sign_in_android:compileReleaseJavaWithJavac (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:compileReleaseJavaWithJavac (Thread[#918,Execution worker Thread 4,5,main]) started.
+[+2002 ms] > Task :google_sign_in_android:compileReleaseJavaWithJavac
+[        ] Caching disabled for JdkImageTransform: C:\Users\HP\AppData\Local\Android\sdk\platforms\android-36\core-for-system-modules.jar because:
+[        ]   Build cache is disabled
+[        ] Starting process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe''. Working directory: C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android Command: C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe --version
+[        ] Successfully started process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe''
+[        ] Starting process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\javac.exe''. Working directory: C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android Command: C:\Program Files\Android\Android Studio\jbr\bin\javac.exe --system=none --patch-module=java.base=C:\Users\HP\AppData\Local\Android\sdk\platforms\android-36\core-for-system-modules.jar -d C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\temp C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\temp\module-info.java
+[        ] Successfully started process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\javac.exe''
+[ +493 ms] Starting process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jmod.exe''. Working directory: C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android Command: C:\Program Files\Android\Android Studio\jbr\bin\jmod.exe create --module-version 21 --target-platform LINUX-OTHER --class-path C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\temp\module.jar C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\temp\jmod\java.base.jmod
+[        ] Successfully started process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jmod.exe''
+[ +794 ms] Starting process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe''. Working directory: C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android Command: C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe --module-path C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\temp\jmod --add-modules java.base --output C:\Users\HP\.gradle\caches\8.14\transforms\e370929d754504d5aba1f91477a755bf-8da6d577-90f3-40f7-8349-23204a1f3386\transformed\output\jdkImage --disable-plugin system-modules
+[        ] Successfully started process 'command 'C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe''
+[ +901 ms] Custom actions are attached to task ':google_sign_in_android:compileReleaseJavaWithJavac'.
+[        ] Caching disabled for task ':google_sign_in_android:compileReleaseJavaWithJavac' because:
+[        ]   Build cache is disabled
+[        ] Task ':google_sign_in_android:compileReleaseJavaWithJavac' is not up-to-date because:
+[        ]   No history is available.
+[        ] The input changes require a full rebuild for incremental task ':google_sign_in_android:compileReleaseJavaWithJavac'.
+[        ] Compilation mode: in-process compilation
+[ +107 ms] Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+[        ] Compiling with toolchain 'C:\Program Files\Android\Android Studio\jbr'.
+[        ] file or directory 'C:\Users\HP\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.7\android\src\release\java', not found
+[        ] Compiling with JDK Java compiler API.
+[ +496 ms] Class dependency analysis for incremental compilation took 0.012 secs.
+[ +994 ms] Created classpath snapshot for incremental compilation in 0.934 secs.
+[        ] Resolve mutations for :google_sign_in_android:mergeReleaseGeneratedProguardFiles (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:mergeReleaseGeneratedProguardFiles (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] > Task :google_sign_in_android:mergeReleaseGeneratedProguardFiles
+[        ] Caching disabled for task ':google_sign_in_android:mergeReleaseGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Task ':google_sign_in_android:mergeReleaseGeneratedProguardFiles' is not up-to-date because:
+[        ]   No history is available.
+[        ] Resolve mutations for :google_sign_in_android:exportReleaseConsumerProguardFiles (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] :google_sign_in_android:exportReleaseConsumerProguardFiles (Thread[#918,Execution worker Thread 4,5,main]) started.
+[        ] Resolve mutations for :app:buildKotlinToolingMetadata (Thread[#915,Execution worker,5,main]) started.
+[        ] :app:buildKotlinToolingMetadata (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :google_sign_in_android:exportReleaseConsumerProguardFiles
+[        ] Caching disabled for task ':google_sign_in_android:exportReleaseConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':google_sign_in_android:exportReleaseConsumerProguardFiles' is not up-to-date because:
+[        ]   No history is available.
+[        ] > Task :app:buildKotlinToolingMetadata UP-TO-DATE
+[   +1 ms] Caching disabled for task ':app:buildKotlinToolingMetadata' because:
+[        ]   Build cache is disabled
+[   +1 ms]   Caching has been disabled for the task
+[        ] Skipping task ':app:buildKotlinToolingMetadata' as it is up-to-date.
+[        ] work action resolve exportReleaseConsumerProguardFiles (project :google_sign_in_android) (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] FilterShrinkerRulesTransform (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] Resolve mutations for :app:checkReleaseDuplicateClasses (Thread[#919,Execution worker Thread 5,5,main]) started.
+[        ] :app:checkReleaseDuplicateClasses (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] > Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+[        ] Caching disabled for task ':app:checkReleaseDuplicateClasses' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':app:checkReleaseDuplicateClasses' as it is up-to-date.
+[        ] Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] :app:checkKotlinGradlePluginConfigurationErrors (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[        ] Resolve mutations for :firebase_auth:writeReleaseAarMetadata (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] :firebase_auth:writeReleaseAarMetadata (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] > Task :firebase_auth:writeReleaseAarMetadata UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:writeReleaseAarMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_auth:writeReleaseAarMetadata' as it is up-to-date.
+[        ] work action resolve aar-metadata.properties (project :firebase_auth) (Thread[#917,Execution worker Thread 3,5,main]) started.
+[        ] Resolve mutations for :firebase_core:writeReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[        ] :firebase_core:writeReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[        ] > Task :firebase_core:writeReleaseAarMetadata UP-TO-DATE
+[        ] Caching disabled for task ':firebase_core:writeReleaseAarMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':firebase_core:writeReleaseAarMetadata' as it is up-to-date.
+[        ] work action resolve aar-metadata.properties (project :firebase_core) (Thread[#914,included builds,5,main]) started.
+[        ] Resolve mutations for :google_sign_in_android:writeReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[        ] :google_sign_in_android:writeReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[        ] > Task :google_sign_in_android:writeReleaseAarMetadata UP-TO-DATE
+[        ] Caching disabled for task ':google_sign_in_android:writeReleaseAarMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':google_sign_in_android:writeReleaseAarMetadata' as it is up-to-date.
+[        ] work action resolve aar-metadata.properties (project :google_sign_in_android) (Thread[#914,included builds,5,main]) started.
+[        ] Resolve mutations for :app:checkReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[        ] :app:checkReleaseAarMetadata (Thread[#914,included builds,5,main]) started.
+[  +82 ms] Resolve mutations for :app:cleanMergeReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] :app:cleanMergeReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :app:cleanMergeReleaseAssets UP-TO-DATE
+[        ] Caching disabled for task ':app:cleanMergeReleaseAssets' because:
+[        ]   Build cache is disabled
+[        ] Task ':app:cleanMergeReleaseAssets' is not up-to-date because:
+[        ]   Task has not declared any outputs despite executing actions.
+[        ] Resolve mutations for :app:mergeReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] :app:mergeReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :app:mergeReleaseShaders UP-TO-DATE
+[        ] Caching disabled for task ':app:mergeReleaseShaders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':app:mergeReleaseShaders' as it is up-to-date.
+[        ] Resolve mutations for :app:compileReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] :app:compileReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :app:compileReleaseShaders NO-SOURCE
+[        ] Skipping task ':app:compileReleaseShaders' as it has no source files and no previous output files.
+[        ] Resolve mutations for :app:generateReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] :app:generateReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :app:generateReleaseAssets UP-TO-DATE
+[        ] Skipping task ':app:generateReleaseAssets' as it has no actions.
+[        ] Resolve mutations for :firebase_auth:mergeReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:mergeReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:mergeReleaseShaders UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:mergeReleaseShaders' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_auth:mergeReleaseShaders' as it is up-to-date.
+[        ] Resolve mutations for :firebase_auth:compileReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:compileReleaseShaders (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:compileReleaseShaders NO-SOURCE
+[        ] Skipping task ':firebase_auth:compileReleaseShaders' as it has no source files and no previous output files.
+[        ] Resolve mutations for :firebase_auth:generateReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:generateReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :firebase_auth:generateReleaseAssets UP-TO-DATE
+[        ] Skipping task ':firebase_auth:generateReleaseAssets' as it has no actions.
+[        ] Resolve mutations for :firebase_auth:mergeReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] :firebase_auth:mergeReleaseAssets (Thread[#915,Execution worker,5,main]) started.
+[        ] > Task :app:checkReleaseAarMetadata FAILED
+[        ] Caching disabled for task ':app:checkReleaseAarMetadata' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Task ':app:checkReleaseAarMetadata' is not up-to-date because:
+[        ]   Class path of task ':app:checkReleaseAarMetadata' has changed from cb6b3343a1e6552b70c2be2c235edee7 to 5efd8c4d1557e0d618dd065de0c538c6.
+[        ] > Task :firebase_auth:mergeReleaseAssets UP-TO-DATE
+[        ] Caching disabled for task ':firebase_auth:mergeReleaseAssets' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':firebase_auth:mergeReleaseAssets' as it is up-to-date.
+[  +78 ms] Build 39c8b757-41e5-4a18-8190-26b6d9dcddad is closed
+[        ] [Incubating] Problems report is available at: file:///C:/Flutterdev/projects/StudySpark/build/reports/problems/problems-report.html
+[        ] FAILURE: Build 
+failed with an exception.
+[        ] * What went wrong:
+[        ] Execution failed 
+for task ':app:checkReleaseAa
+rMetadata'.
+[        ] > A failure 
+occurred while executing com.
+android.build.gradle.internal
+.tasks.CheckAarMetadataWorkAc
+tion
+[        ]    > 4 issues 
+were found when checking AAR 
+metadata:
+[        ]        1.  
+Dependency 'androidx.credenti
+als:credentials-play-services
+-auth:1.5.0' requires 
+libraries and applications 
+that
+[        ]            depend 
+on it to compile against 
+version 35 or later of the
+[        ]            
+Android APIs.
+[        ]            :app 
+is currently compiled 
+against android-34.
+[        ]            
+Recommended action: Update 
+this project to use a newer 
+compileSdk
+[        ]            of at 
+least 35, for example 36.
+[        ]            Note 
+that updating a library or 
+application's compileSdk 
+(which
+[        ]            allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]            
+targetSdk (which opts the 
+app in to new runtime 
+behavior) and
+[        ]            minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]            on).
+[        ]        2.  
+Dependency 'androidx.credenti
+als:credentials:1.5.0' 
+requires libraries and 
+applications that
+[        ]            depend 
+on it to compile against 
+version 35 or later of the
+[        ]            
+Android APIs.
+[        ]            :app 
+is currently compiled 
+against android-34.
+[        ]            
+Recommended action: Update 
+this project to use a newer 
+compileSdk
+[        ]            of at 
+least 35, for example 36.
+[        ]            Note 
+that updating a library or 
+application's compileSdk 
+(which
+[        ]            allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]            
+targetSdk (which opts the 
+app in to new runtime 
+behavior) and
+[        ]            minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]            on).
+[        ]        3.  
+Dependency 'androidx.core:cor
+e-ktx:1.15.0' requires 
+libraries and applications 
+that
+[        ]            depend 
+on it to compile against 
+version 35 or later of the
+[        ]            
+Android APIs.
+[        ]            :app 
+is currently compiled 
+against android-34.
+[        ]            
+Recommended action: Update 
+this project to use a newer 
+compileSdk
+[        ]            of at 
+least 35, for example 36.
+[        ]            Note 
+that updating a library or 
+application's compileSdk 
+(which
+[        ]            allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]            
+targetSdk (which opts the 
+app in to new runtime 
+behavior) and
+[        ]            minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]            on).
+[        ]        4.  
+Dependency 
+'androidx.core:core:1.15.0' 
+requires libraries and 
+applications that
+[        ]            depend 
+on it to compile against 
+version 35 or later of the
+[        ]            
+Android APIs.
+[        ]            :app 
+is currently compiled 
+against android-34.
+[        ]            
+Recommended action: Update 
+this project to use a newer 
+compileSdk
+[        ]            of at 
+least 35, for example 36.
+[        ]            Note 
+that updating a library or 
+application's compileSdk 
+(which
+[        ]            allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]            
+targetSdk (which opts the 
+app in to new runtime 
+behavior) and
+[        ]            minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]            on).
+[        ] * Try:
+[        ] > Run with 
+--debug option to get more 
+log output.
+[        ] > Run with --scan 
+to get full insights.
+[        ] > Get more help 
+at https://help.gradle.org.
+[        ] * Exception is:
+[        ] org.gradle.api.tas
+ks.TaskExecutionException: 
+Execution failed for task ':a
+pp:checkReleaseAarMetadata'.
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Exe
+cuteActionsTaskExecuter.lambd
+a$executeIfValid$1(ExecuteAct
+ionsTaskExecuter.java:130)
+[        ] 	at org.gradle.int
+ernal.Try$Failure.ifSuccessfu
+lOrElse(Try.java:293)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Exe
+cuteActionsTaskExecuter.execu
+teIfValid(ExecuteActionsTaskE
+xecuter.java:128)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Exe
+cuteActionsTaskExecuter.execu
+te(ExecuteActionsTaskExecuter
+.java:116)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Pro
+blemsTaskPathTrackingTaskExec
+uter.execute(ProblemsTaskPath
+TrackingTaskExecuter.java:41)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Fin
+alizePropertiesTaskExecuter.e
+xecute(FinalizePropertiesTask
+Executer.java:46)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Res
+olveTaskExecutionModeExecuter
+.execute(ResolveTaskExecution
+ModeExecuter.java:51)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Ski
+pTaskWithNoActionsExecuter.ex
+ecute(SkipTaskWithNoActionsEx
+ecuter.java:57)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Ski
+pOnlyIfTaskExecuter.execute(S
+kipOnlyIfTaskExecuter.java:74
+)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Cat
+chExceptionTaskExecuter.execu
+te(CatchExceptionTaskExecuter
+.java:36)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.execut
+eTask(EventFiringTaskExecuter
+.java:77)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.call(E
+ventFiringTaskExecuter.java:5
+5)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.call(E
+ventFiringTaskExecuter.java:5
+2)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter.execute(
+EventFiringTaskExecuter.java:
+52)
+[        ] 	at org.gradle.exe
+cution.plan.LocalTaskNodeExec
+utor.execute(LocalTaskNodeExe
+cutor.java:42)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$InvokeNodeExecu
+torsAction.execute(DefaultTas
+kExecutionGraph.java:331)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$InvokeNodeExecu
+torsAction.execute(DefaultTas
+kExecutionGraph.java:318)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.lambda$ex
+ecute$0(DefaultTaskExecutionG
+raph.java:314)
+[        ] 	at org.gradle.int
+ernal.operations.CurrentBuild
+OperationRef.with(CurrentBuil
+dOperationRef.java:85)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.execute(D
+efaultTaskExecutionGraph.java
+:314)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.execute(D
+efaultTaskExecutionGraph.java
+:303)
+[        ] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or$ExecutorWorker.execute(Def
+aultPlanExecutor.java:459)
+[        ] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or$ExecutorWorker.run(Default
+PlanExecutor.java:376)
+[        ] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or.process(DefaultPlanExecuto
+r.java:111)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph.executeWithServ
+ices(DefaultTaskExecutionGrap
+h.java:138)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph.execute(Default
+TaskExecutionGraph.java:123)
+[        ] 	at org.gradle.exe
+cution.SelectedTaskExecutionA
+ction.execute(SelectedTaskExe
+cutionAction.java:35)
+[        ] 	at org.gradle.exe
+cution.DryRunBuildExecutionAc
+tion.execute(DryRunBuildExecu
+tionAction.java:51)
+[        ] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor$ExecuteTask
+s.call(BuildOperationFiringBu
+ildWorkerExecutor.java:54)
+[        ] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor$ExecuteTask
+s.call(BuildOperationFiringBu
+ildWorkerExecutor.java:43)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[        ] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor.execute(Bui
+ldOperationFiringBuildWorkerE
+xecutor.java:40)
+[        ] 	at org.gradle.int
+ernal.build.DefaultBuildLifec
+ycleController.lambda$execute
+Tasks$10(DefaultBuildLifecycl
+eController.java:313)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.doTransition(StateTr
+ansitionController.java:266)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.lambda$tryTransition
+$8(StateTransitionController.
+java:177)
+[        ] 	at org.gradle.int
+ernal.work.DefaultSynchronize
+r.withLock(DefaultSynchronize
+r.java:46)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.tryTransition(StateT
+ransitionController.java:177)
+[        ] 	at org.gradle.int
+ernal.build.DefaultBuildLifec
+ycleController.executeTasks(D
+efaultBuildLifecycleControlle
+r.java:304)
+[        ] 	at org.gradle.int
+ernal.build.DefaultBuildWorkG
+raphController$DefaultBuildWo
+rkGraph.runWork(DefaultBuildW
+orkGraphController.java:220)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withLocks(DefaultWork
+erLeaseService.java:263)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.runAsWorkerThread(Def
+aultWorkerLeaseService.java:1
+27)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller.doRun(DefaultBuildC
+ontroller.java:181)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller.access$000(DefaultB
+uildController.java:50)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller$BuildOpRunnable.lam
+bda$run$0(DefaultBuildControl
+ler.java:198)
+[        ] 	at org.gradle.int
+ernal.operations.CurrentBuild
+OperationRef.with(CurrentBuil
+dOperationRef.java:85)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller$BuildOpRunnable.run
+(DefaultBuildController.java:
+198)
+[        ] 	at java.base/java
+.util.concurrent.Executors$Ru
+nnableAdapter.call(Unknown 
+Source)
+[        ] 	at java.base/java
+.util.concurrent.FutureTask.r
+un(Unknown Source)
+[        ] 	at org.gradle.int
+ernal.concurrent.ExecutorPoli
+cy$CatchAndRecordFailures.onE
+xecute(ExecutorPolicy.java:64
+)
+[        ] 	at org.gradle.int
+ernal.concurrent.AbstractMana
+gedExecutor$1.run(AbstractMan
+agedExecutor.java:48)
+[        ] 	at java.base/java
+.util.concurrent.ThreadPoolEx
+ecutor.runWorker(Unknown 
+Source)
+[        ] 	at java.base/java
+.util.concurrent.ThreadPoolEx
+ecutor$Worker.run(Unknown 
+Source)
+[        ] 	at java.base/java
+.lang.Thread.run(Unknown 
+Source)
+[        ] Caused by: org.gra
+dle.workers.internal.DefaultW
+orkerExecutor$WorkExecutionEx
+ception: A failure occurred 
+while executing com.android.b
+uild.gradle.internal.tasks.Ch
+eckAarMetadataWorkAction
+[        ] 	at org.gradle.wor
+kers.internal.DefaultWorkerEx
+ecutor$WorkItemExecution.wait
+ForCompletion(DefaultWorkerEx
+ecutor.java:287)
+[        ] 	at org.gradle.int
+ernal.work.DefaultAsyncWorkTr
+acker.lambda$waitForItemsAndG
+atherFailures$2(DefaultAsyncW
+orkTracker.java:130)
+[        ] 	at org.gradle.int
+ernal.Factories$1.create(Fact
+ories.java:31)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withoutLocks(DefaultW
+orkerLeaseService.java:335)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withoutLocks(DefaultW
+orkerLeaseService.java:318)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withoutLock(DefaultWo
+rkerLeaseService.java:323)
+[        ] 	at org.gradle.int
+ernal.work.DefaultAsyncWorkTr
+acker.waitForItemsAndGatherFa
+ilures(DefaultAsyncWorkTracke
+r.java:126)
+[        ] 	at org.gradle.int
+ernal.work.DefaultAsyncWorkTr
+acker.waitForItemsAndGatherFa
+ilures(DefaultAsyncWorkTracke
+r.java:92)
+[        ] 	at org.gradle.int
+ernal.work.DefaultAsyncWorkTr
+acker.waitForAll(DefaultAsync
+WorkTracker.java:78)
+[        ] 	at org.gradle.int
+ernal.work.DefaultAsyncWorkTr
+acker.waitForCompletion(Defau
+ltAsyncWorkTracker.java:66)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution$3.run(TaskExecutio
+n.java:252)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$1.execute(Def
+aultBuildOperationRunner.java
+:30)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$1.execute(Def
+aultBuildOperationRunner.java
+:27)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.run(DefaultBu
+ildOperationRunner.java:48)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution.executeAction(Task
+Execution.java:229)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution.executeActions(Tas
+kExecution.java:212)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution.executeWithPreviou
+sOutputFiles(TaskExecution.ja
+va:195)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution.execute(TaskExecut
+ion.java:162)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step.executeInternal(ExecuteS
+tep.java:105)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step.access$000(ExecuteStep.j
+ava:44)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step$1.call(ExecuteStep.java:
+59)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step$1.call(ExecuteStep.java:
+56)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step.execute(ExecuteStep.java
+:56)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+Step.execute(ExecuteStep.java
+:44)
+[        ] 	at org.gradle.int
+ernal.execution.steps.CancelE
+xecutionStep.execute(CancelEx
+ecutionStep.java:42)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Timeout
+Step.executeWithoutTimeout(Ti
+meoutStep.java:75)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Timeout
+Step.execute(TimeoutStep.java
+:55)
+[        ] 	at org.gradle.int
+ernal.execution.steps.PreCrea
+teOutputParentsStep.execute(P
+reCreateOutputParentsStep.jav
+a:50)
+[        ] 	at org.gradle.int
+ernal.execution.steps.PreCrea
+teOutputParentsStep.execute(P
+reCreateOutputParentsStep.jav
+a:28)
+[        ] 	at org.gradle.int
+ernal.execution.steps.RemoveP
+reviousOutputsStep.execute(Re
+movePreviousOutputsStep.java:
+67)
+[        ] 	at org.gradle.int
+ernal.execution.steps.RemoveP
+reviousOutputsStep.execute(Re
+movePreviousOutputsStep.java:
+37)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Broadca
+stChangingOutputsStep.execute
+(BroadcastChangingOutputsStep
+.java:61)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Broadca
+stChangingOutputsStep.execute
+(BroadcastChangingOutputsStep
+.java:26)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Capture
+OutputsAfterExecutionStep.exe
+cute(CaptureOutputsAfterExecu
+tionStep.java:69)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Capture
+OutputsAfterExecutionStep.exe
+cute(CaptureOutputsAfterExecu
+tionStep.java:46)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+InputChangesStep.execute(Reso
+lveInputChangesStep.java:40)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+InputChangesStep.execute(Reso
+lveInputChangesStep.java:29)
+[        ] 	at org.gradle.int
+ernal.execution.steps.BuildCa
+cheStep.executeWithoutCache(B
+uildCacheStep.java:189)
+[        ] 	at org.gradle.int
+ernal.execution.steps.BuildCa
+cheStep.lambda$execute$1(Buil
+dCacheStep.java:75)
+[        ] 	at org.gradle.int
+ernal.Either$Right.fold(Eithe
+r.java:175)
+[        ] 	at org.gradle.int
+ernal.execution.caching.Cachi
+ngState.fold(CachingState.jav
+a:62)
+[        ] 	at org.gradle.int
+ernal.execution.steps.BuildCa
+cheStep.execute(BuildCacheSte
+p.java:73)
+[        ] 	at org.gradle.int
+ernal.execution.steps.BuildCa
+cheStep.execute(BuildCacheSte
+p.java:48)
+[        ] 	at org.gradle.int
+ernal.execution.steps.StoreEx
+ecutionStateStep.execute(Stor
+eExecutionStateStep.java:46)
+[        ] 	at org.gradle.int
+ernal.execution.steps.StoreEx
+ecutionStateStep.execute(Stor
+eExecutionStateStep.java:35)
+[        ] 	at org.gradle.int
+ernal.execution.steps.SkipUpT
+oDateStep.executeBecause(Skip
+UpToDateStep.java:75)
+[        ] 	at org.gradle.int
+ernal.execution.steps.SkipUpT
+oDateStep.lambda$execute$2(Sk
+ipUpToDateStep.java:53)
+[        ] 	at java.base/java
+.util.Optional.orElseGet(Unkn
+own Source)
+[        ] 	at org.gradle.int
+ernal.execution.steps.SkipUpT
+oDateStep.execute(SkipUpToDat
+eStep.java:53)
+[        ] 	at org.gradle.int
+ernal.execution.steps.SkipUpT
+oDateStep.execute(SkipUpToDat
+eStep.java:35)
+[        ] 	at org.gradle.int
+ernal.execution.steps.legacy.
+MarkSnapshottingInputsFinishe
+dStep.execute(MarkSnapshottin
+gInputsFinishedStep.java:37)
+[        ] 	at org.gradle.int
+ernal.execution.steps.legacy.
+MarkSnapshottingInputsFinishe
+dStep.execute(MarkSnapshottin
+gInputsFinishedStep.java:27)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+IncrementalCachingStateStep.e
+xecuteDelegate(ResolveIncreme
+ntalCachingStateStep.java:49)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+IncrementalCachingStateStep.e
+xecuteDelegate(ResolveIncreme
+ntalCachingStateStep.java:27)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tResolveCachingStateStep.exec
+ute(AbstractResolveCachingSta
+teStep.java:71)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tResolveCachingStateStep.exec
+ute(AbstractResolveCachingSta
+teStep.java:39)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+ChangesStep.execute(ResolveCh
+angesStep.java:65)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Resolve
+ChangesStep.execute(ResolveCh
+angesStep.java:36)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Validat
+eStep.execute(ValidateStep.ja
+va:107)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Validat
+eStep.execute(ValidateStep.ja
+va:56)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tCaptureStateBeforeExecutionS
+tep.execute(AbstractCaptureSt
+ateBeforeExecutionStep.java:6
+4)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tCaptureStateBeforeExecutionS
+tep.execute(AbstractCaptureSt
+ateBeforeExecutionStep.java:4
+3)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tSkipEmptyWorkStep.executeWit
+hNonEmptySources(AbstractSkip
+EmptyWorkStep.java:125)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tSkipEmptyWorkStep.execute(Ab
+stractSkipEmptyWorkStep.java:
+56)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Abstrac
+tSkipEmptyWorkStep.execute(Ab
+stractSkipEmptyWorkStep.java:
+36)
+[        ] 	at org.gradle.int
+ernal.execution.steps.legacy.
+MarkSnapshottingInputsStarted
+Step.execute(MarkSnapshotting
+InputsStartedStep.java:38)
+[        ] 	at org.gradle.int
+ernal.execution.steps.LoadPre
+viousExecutionStateStep.execu
+te(LoadPreviousExecutionState
+Step.java:36)
+[        ] 	at org.gradle.int
+ernal.execution.steps.LoadPre
+viousExecutionStateStep.execu
+te(LoadPreviousExecutionState
+Step.java:23)
+[        ] 	at org.gradle.int
+ernal.execution.steps.HandleS
+taleOutputsStep.execute(Handl
+eStaleOutputsStep.java:75)
+[        ] 	at org.gradle.int
+ernal.execution.steps.HandleS
+taleOutputsStep.execute(Handl
+eStaleOutputsStep.java:41)
+[        ] 	at org.gradle.int
+ernal.execution.steps.AssignM
+utableWorkspaceStep.lambda$ex
+ecute$0(AssignMutableWorkspac
+eStep.java:35)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Tas
+kExecution$4.withWorkspace(Ta
+skExecution.java:289)
+[        ] 	at org.gradle.int
+ernal.execution.steps.AssignM
+utableWorkspaceStep.execute(A
+ssignMutableWorkspaceStep.jav
+a:31)
+[        ] 	at org.gradle.int
+ernal.execution.steps.AssignM
+utableWorkspaceStep.execute(A
+ssignMutableWorkspaceStep.jav
+a:22)
+[        ] 	at org.gradle.int
+ernal.execution.steps.ChooseP
+ipelineStep.execute(ChoosePip
+elineStep.java:40)
+[        ] 	at org.gradle.int
+ernal.execution.steps.ChooseP
+ipelineStep.execute(ChoosePip
+elineStep.java:23)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+WorkBuildOperationFiringStep.
+lambda$execute$2(ExecuteWorkB
+uildOperationFiringStep.java:
+67)
+[        ] 	at java.base/java
+.util.Optional.orElseGet(Unkn
+own Source)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Execute
+WorkBuildOperationFiringStep.
+execute(ExecuteWorkBuildOpera
+tionFiringStep.java:67)
+[   +1 ms] 	at org.gradle.int
+ernal.execution.steps.Execute
+WorkBuildOperationFiringStep.
+execute(ExecuteWorkBuildOpera
+tionFiringStep.java:39)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Identit
+yCacheStep.execute(IdentityCa
+cheStep.java:46)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Identit
+yCacheStep.execute(IdentityCa
+cheStep.java:34)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Identif
+yStep.execute(IdentifyStep.ja
+va:48)
+[        ] 	at org.gradle.int
+ernal.execution.steps.Identif
+yStep.execute(IdentifyStep.ja
+va:35)
+[        ] 	at org.gradle.int
+ernal.execution.impl.DefaultE
+xecutionEngine$1.execute(Defa
+ultExecutionEngine.java:64)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Exe
+cuteActionsTaskExecuter.execu
+teIfValid(ExecuteActionsTaskE
+xecuter.java:127)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Exe
+cuteActionsTaskExecuter.execu
+te(ExecuteActionsTaskExecuter
+.java:116)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Pro
+blemsTaskPathTrackingTaskExec
+uter.execute(ProblemsTaskPath
+TrackingTaskExecuter.java:41)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Fin
+alizePropertiesTaskExecuter.e
+xecute(FinalizePropertiesTask
+Executer.java:46)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Res
+olveTaskExecutionModeExecuter
+.execute(ResolveTaskExecution
+ModeExecuter.java:51)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Ski
+pTaskWithNoActionsExecuter.ex
+ecute(SkipTaskWithNoActionsEx
+ecuter.java:57)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Ski
+pOnlyIfTaskExecuter.execute(S
+kipOnlyIfTaskExecuter.java:74
+)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Cat
+chExceptionTaskExecuter.execu
+te(CatchExceptionTaskExecuter
+.java:36)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.execut
+eTask(EventFiringTaskExecuter
+.java:77)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.call(E
+ventFiringTaskExecuter.java:5
+5)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter$1.call(E
+ventFiringTaskExecuter.java:5
+2)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[        ] 	at org.gradle.api
+.internal.tasks.execution.Eve
+ntFiringTaskExecuter.execute(
+EventFiringTaskExecuter.java:
+52)
+[        ] 	at org.gradle.exe
+cution.plan.LocalTaskNodeExec
+utor.execute(LocalTaskNodeExe
+cutor.java:42)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$InvokeNodeExecu
+torsAction.execute(DefaultTas
+kExecutionGraph.java:331)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$InvokeNodeExecu
+torsAction.execute(DefaultTas
+kExecutionGraph.java:318)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.lambda$ex
+ecute$0(DefaultTaskExecutionG
+raph.java:314)
+[        ] 	at org.gradle.int
+ernal.operations.CurrentBuild
+OperationRef.with(CurrentBuil
+dOperationRef.java:85)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.execute(D
+efaultTaskExecutionGraph.java
+:314)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph$BuildOperationA
+wareExecutionAction.execute(D
+efaultTaskExecutionGraph.java
+:303)
+[        ] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or$ExecutorWorker.execute(Def
+aultPlanExecutor.java:459)
+[   +1 ms] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or$ExecutorWorker.run(Default
+PlanExecutor.java:376)
+[        ] 	at org.gradle.exe
+cution.plan.DefaultPlanExecut
+or.process(DefaultPlanExecuto
+r.java:111)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph.executeWithServ
+ices(DefaultTaskExecutionGrap
+h.java:138)
+[        ] 	at org.gradle.exe
+cution.taskgraph.DefaultTaskE
+xecutionGraph.execute(Default
+TaskExecutionGraph.java:123)
+[        ] 	at org.gradle.exe
+cution.SelectedTaskExecutionA
+ction.execute(SelectedTaskExe
+cutionAction.java:35)
+[        ] 	at org.gradle.exe
+cution.DryRunBuildExecutionAc
+tion.execute(DryRunBuildExecu
+tionAction.java:51)
+[        ] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor$ExecuteTask
+s.call(BuildOperationFiringBu
+ildWorkerExecutor.java:54)
+[        ] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor$ExecuteTask
+s.call(BuildOperationFiringBu
+ildWorkerExecutor.java:43)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[   +1 ms] 	at org.gradle.exe
+cution.BuildOperationFiringBu
+ildWorkerExecutor.execute(Bui
+ldOperationFiringBuildWorkerE
+xecutor.java:40)
+[        ] 	at org.gradle.int
+ernal.build.DefaultBuildLifec
+ycleController.lambda$execute
+Tasks$10(DefaultBuildLifecycl
+eController.java:313)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.doTransition(StateTr
+ansitionController.java:266)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.lambda$tryTransition
+$8(StateTransitionController.
+java:177)
+[        ] 	at org.gradle.int
+ernal.work.DefaultSynchronize
+r.withLock(DefaultSynchronize
+r.java:46)
+[        ] 	at org.gradle.int
+ernal.model.StateTransitionCo
+ntroller.tryTransition(StateT
+ransitionController.java:177)
+[        ] 	at org.gradle.int
+ernal.build.DefaultBuildLifec
+ycleController.executeTasks(D
+efaultBuildLifecycleControlle
+r.java:304)
+[   +1 ms] 	at org.gradle.int
+ernal.build.DefaultBuildWorkG
+raphController$DefaultBuildWo
+rkGraph.runWork(DefaultBuildW
+orkGraphController.java:220)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withLocks(DefaultWork
+erLeaseService.java:263)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.runAsWorkerThread(Def
+aultWorkerLeaseService.java:1
+27)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller.doRun(DefaultBuildC
+ontroller.java:181)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller.access$000(DefaultB
+uildController.java:50)
+[   +2 ms] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller$BuildOpRunnable.lam
+bda$run$0(DefaultBuildControl
+ler.java:198)
+[        ] 	at org.gradle.int
+ernal.operations.CurrentBuild
+OperationRef.with(CurrentBuil
+dOperationRef.java:85)
+[        ] 	at org.gradle.com
+posite.internal.DefaultBuildC
+ontroller$BuildOpRunnable.run
+(DefaultBuildController.java:
+198)
+[   +6 ms] 	at java.base/java
+.util.concurrent.Executors$Ru
+nnableAdapter.call(Unknown 
+Source)
+[        ] 	at java.base/java
+.util.concurrent.FutureTask.r
+un(Unknown Source)
+[        ] 	at org.gradle.int
+ernal.concurrent.ExecutorPoli
+cy$CatchAndRecordFailures.onE
+xecute(ExecutorPolicy.java:64
+)
+[        ] 	at org.gradle.int
+ernal.concurrent.AbstractMana
+gedExecutor$1.run(AbstractMan
+agedExecutor.java:48)
+[        ] 	at java.base/java
+.util.concurrent.ThreadPoolEx
+ecutor.runWorker(Unknown 
+Source)
+[        ] 	at java.base/java
+.util.concurrent.ThreadPoolEx
+ecutor$Worker.run(Unknown 
+Source)
+[        ] 	at java.base/java
+.lang.Thread.run(Unknown 
+Source)
+[        ] Caused by: 
+java.lang.RuntimeException: 
+4 issues were found when 
+checking AAR metadata:
+[        ]   1.  Dependency '
+androidx.credentials:credenti
+als-play-services-auth:1.5.0'
+ requires libraries and 
+applications that
+[        ]       depend on 
+it to compile against 
+version 35 or later of the
+[        ]       Android 
+APIs.
+[        ]       :app is 
+currently compiled against 
+android-34.
+[        ]       Recommended 
+action: Update this project 
+to use a newer compileSdk
+[        ]       of at least 
+35, for example 36.
+[        ]       Note that 
+updating a library or 
+application's compileSdk 
+(which
+[        ]       allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]       targetSdk 
+(which opts the app in to 
+new runtime behavior) and
+[        ]       minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]       on).
+[        ]   2.  Dependency '
+androidx.credentials:credenti
+als:1.5.0' requires 
+libraries and applications 
+that
+[        ]       depend on 
+it to compile against 
+version 35 or later of the
+[        ]       Android 
+APIs.
+[        ]       :app is 
+currently compiled against 
+android-34.
+[        ]       Recommended 
+action: Update this project 
+to use a newer compileSdk
+[        ]       of at least 
+35, for example 36.
+[        ]       Note that 
+updating a library or 
+application's compileSdk 
+(which
+[        ]       allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]       targetSdk 
+(which opts the app in to 
+new runtime behavior) and
+[        ]       minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]       on).
+[        ]   3.  Dependency '
+androidx.core:core-ktx:1.15.0
+' requires libraries and 
+applications that
+[        ]       depend on 
+it to compile against 
+version 35 or later of the
+[        ]       Android 
+APIs.
+[        ]       :app is 
+currently compiled against 
+android-34.
+[        ]       Recommended 
+action: Update this project 
+to use a newer compileSdk
+[        ]       of at least 
+35, for example 36.
+[        ]       Note that 
+updating a library or 
+application's compileSdk 
+(which
+[        ]       allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]       targetSdk 
+(which opts the app in to 
+new runtime behavior) and
+[        ]       minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]       on).
+[        ]   4.  Dependency 
+'androidx.core:core:1.15.0' 
+requires libraries and 
+applications that
+[        ]       depend on 
+it to compile against 
+version 35 or later of the
+[        ]       Android 
+APIs.
+[        ]       :app is 
+currently compiled against 
+android-34.
+[        ]       Recommended 
+action: Update this project 
+to use a newer compileSdk
+[        ]       of at least 
+35, for example 36.
+[        ]       Note that 
+updating a library or 
+application's compileSdk 
+(which
+[        ]       allows 
+newer APIs to be used) can 
+be done separately from 
+updating
+[        ]       targetSdk 
+(which opts the app in to 
+new runtime behavior) and
+[        ]       minSdk 
+(which determines which 
+devices the app can be 
+installed
+[        ]       on).
+[        ] 	at com.android.bu
+ild.gradle.internal.tasks.Che
+ckAarMetadataWorkAction.execu
+te(CheckAarMetadataTask.kt:28
+8)
+[        ] 	at org.gradle.wor
+kers.internal.DefaultWorkerSe
+rver.execute(DefaultWorkerSer
+ver.java:63)
+[        ] 	at org.gradle.wor
+kers.internal.NoIsolationWork
+erFactory$1$1.create(NoIsolat
+ionWorkerFactory.java:66)
+[        ] 	at org.gradle.wor
+kers.internal.NoIsolationWork
+erFactory$1$1.create(NoIsolat
+ionWorkerFactory.java:62)
+[        ] 	at org.gradle.int
+ernal.classloader.ClassLoader
+Utils.executeInClassloader(Cl
+assLoaderUtils.java:100)
+[        ] 	at org.gradle.wor
+kers.internal.NoIsolationWork
+erFactory$1.lambda$execute$0(
+NoIsolationWorkerFactory.java
+:62)
+[   +2 ms] 	at org.gradle.wor
+kers.internal.AbstractWorker$
+1.call(AbstractWorker.java:44
+)
+[        ] 	at org.gradle.wor
+kers.internal.AbstractWorker$
+1.call(AbstractWorker.java:41
+)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+10)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$CallableBuild
+OperationWorker.execute(Defau
+ltBuildOperationRunner.java:2
+05)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner$2.execute(Def
+aultBuildOperationRunner.java
+:60)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:1
+67)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.execute(Defau
+ltBuildOperationRunner.java:6
+0)
+[        ] 	at org.gradle.int
+ernal.operations.DefaultBuild
+OperationRunner.call(DefaultB
+uildOperationRunner.java:54)
+[        ] 	at org.gradle.wor
+kers.internal.AbstractWorker.
+executeWrappedInBuildOperatio
+n(AbstractWorker.java:41)
+[        ] 	at org.gradle.wor
+kers.internal.NoIsolationWork
+erFactory$1.execute(NoIsolati
+onWorkerFactory.java:59)
+[        ] 	at org.gradle.wor
+kers.internal.DefaultWorkerEx
+ecutor.lambda$submitWork$0(De
+faultWorkerExecutor.java:174)
+[   +2 ms] 	at java.base/java
+.util.concurrent.FutureTask.r
+un(Unknown Source)
+[        ] 	at org.gradle.int
+ernal.work.DefaultConditional
+ExecutionQueue$ExecutionRunne
+r.runExecution(DefaultConditi
+onalExecutionQueue.java:194)
+[        ] 	at org.gradle.int
+ernal.work.DefaultConditional
+ExecutionQueue$ExecutionRunne
+r.access$700(DefaultCondition
+alExecutionQueue.java:127)
+[        ] 	at org.gradle.int
+ernal.work.DefaultConditional
+ExecutionQueue$ExecutionRunne
+r$1.run(DefaultConditionalExe
+cutionQueue.java:169)
+[        ] 	at org.gradle.int
+ernal.Factories$1.create(Fact
+ories.java:31)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.withLocks(DefaultWork
+erLeaseService.java:263)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.runAsWorkerThread(Def
+aultWorkerLeaseService.java:1
+27)
+[        ] 	at org.gradle.int
+ernal.work.DefaultWorkerLease
+Service.runAsWorkerThread(Def
+aultWorkerLeaseService.java:1
+32)
+[        ] 	at org.gradle.int
+ernal.work.DefaultConditional
+ExecutionQueue$ExecutionRunne
+r.runBatch(DefaultConditional
+ExecutionQueue.java:164)
+[        ] 	at org.gradle.int
+ernal.work.DefaultConditional
+ExecutionQueue$ExecutionRunne
+r.run(DefaultConditionalExecu
+tionQueue.java:133)
+[        ] 	... 7 more
+[        ] BUILD FAILED in 
+14s
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] 65 actionable tasks: 12 executed, 53 up-to-date
+[        ] Watched directory hierarchies: [C:\Flutterdev\sdk\flutter\packages\flutter_tools\gradle]
+[ +114 ms] Running Gradle task 'assembleRelease'... (completed in 15.2s)
+[  +35 ms] "flutter apk" took 16,358ms.
+[  +95 ms] Gradle task 
+assembleRelease failed with 
+exit code 1
+[        ] 
+           #0      
+throwToolExit (package:flutte
+r_tools/src/base/common.dart:
+34:3)
+           #1      AndroidGra
+dleBuilder.buildGradleApp (pa
+ckage:flutter_tools/src/andro
+id/gradle.dart:592:7)
+           <asynchronous 
+suspension>
+           #2      AndroidGra
+dleBuilder.buildApk (package:
+flutter_tools/src/android/gra
+dle.dart:234:5)
+           <asynchronous 
+suspension>
+           #3      
+BuildApkCommand.runCommand (p
+ackage:flutter_tools/src/comm
+ands/build_apk.dart:131:5)
+           <asynchronous 
+suspension>
+           #4      FlutterCom
+mand.run.<anonymous closure> 
+(package:flutter_tools/src/ru
+nner/flutter_command.dart:155
+9:27)
+           <asynchronous 
+suspension>
+           #5      
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+           <asynchronous 
+suspension>
+           #6      
+CommandRunner.runCommand (pac
+kage:args/command_runner.dart
+:212:13)
+           <asynchronous 
+suspension>
+           #7      FlutterCom
+mandRunner.runCommand.<anonym
+ous closure> (package:flutter
+_tools/src/runner/flutter_com
+mand_runner.dart:487:9)
+           <asynchronous 
+suspension>
+           #8      
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+           <asynchronous 
+suspension>
+           #9      FlutterCom
+mandRunner.runCommand (packag
+e:flutter_tools/src/runner/fl
+utter_command_runner.dart:422
+:5)
+           <asynchronous 
+suspension>
+           #10     
+run.<anonymous 
+closure>.<anonymous closure> 
+(package:flutter_tools/runner
+.dart:104:11)
+           <asynchronous 
+suspension>
+           #11     
+AppContext.run.<anonymous 
+closure> (package:flutter_too
+ls/src/base/context.dart:154:
+19)
+           <asynchronous 
+suspension>
+           #12     main (pack
+age:flutter_tools/executable.
+dart:103:3)
+           <asynchronous 
+suspension>
+
+
+[        ] Running 1 shutdown hook
+[   +4 ms] Shutdown hooks complete
+[ +159 ms] exiting with code 1

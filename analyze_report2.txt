@@ -1,0 +1,32 @@
+﻿Analyzing StudySpark...                                         
+
+  error - The method 'debugPrint' isn't defined for the type 'AIService' - lib\services\ai_service.dart:93:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AIService' - lib\services\ai_service.dart:182:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AIService' - lib\services\ai_service.dart:312:9 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AIService' - lib\services\ai_service.dart:326:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AuthService' - lib\services\auth_service.dart:88:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AuthService' - lib\services\auth_service.dart:118:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AuthService' - lib\services\auth_service.dart:131:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AuthService' - lib\services\auth_service.dart:176:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'AuthService' - lib\services\auth_service.dart:227:5 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'FileUploadService' - lib\services\file_upload_service.dart:42:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'FileUploadService' - lib\services\file_upload_service.dart:83:7 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'FileUploadService' - lib\services\file_upload_service.dart:95:9 - undefined_method
+  error - The method 'debugPrint' isn't defined for the type 'FileUploadService' - lib\services\file_upload_service.dart:104:7 - undefined_method
+
+flutter : 13 issues found. 
+(ran in 3.8s)
+At line:1 char:1
++ flutter analyze --no-pub 
+2>&1 | Out-File -FilePath 
+analyze_report2.tx ...
++ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (13 issu  
+  es found. (ran in 3.8s):   
+ String) [], RemoteExcept    
+ion
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 

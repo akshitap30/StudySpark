@@ -1,0 +1,185 @@
+﻿Analyzing StudySpark...                                         
+
+warning - Unused import: 'dart:io' - lib\data\services\summary_api_service.dart:1:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\data\services\summary_api_service.dart:33:9 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\auth_page.dart:116:47 - deprecated_member_use
+warning - Unused import: 'package:firebase_auth/firebase_auth.dart' - lib\pages\dashboard_page.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:228:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:275:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:278:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:307:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:362:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:375:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:414:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:417:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:452:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:465:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:466:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:559:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:565:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:571:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:578:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\dashboard_page.dart:605:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\flashcard_result_page.dart:152:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\flashcard_result_page.dart:218:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\flashcard_result_page.dart:296:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\flashcard_result_page.dart:297:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\flashcard_result_page.dart:302:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:83:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:115:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:151:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:165:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:174:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:183:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:201:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\landing_page.dart:228:68 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:141:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:217:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:257:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:259:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:301:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:355:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:367:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:456:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:463:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_play_page.dart:514:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:120:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:145:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:165:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:191:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:241:35 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\pages\quiz_result_page.dart:321:29 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:338:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:343:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:372:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:460:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:463:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:502:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_result_page.dart:564:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:178:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:179:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:239:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:305:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:312:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:355:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:362:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:414:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:442:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:470:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:489:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:509:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\quiz_setup_page.dart:544:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\study_input_page.dart:256:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\study_input_page.dart:392:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\study_input_page.dart:408:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\study_input_page.dart:432:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\study_input_page.dart:452:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:190:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:204:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:256:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:269:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:284:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:451:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\summary_result_page.dart:454:26 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\presentation\screens\summary_screen.dart:302:37 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:101:20 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:114:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:164:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:167:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:176:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flashcard_widget.dart:183:43 - deprecated_member_use
+   info - Can't use a relative path to import a library in 'lib' - test\api_test.dart:3:8 - avoid_relative_lib_imports
+   info - Don't invoke 'print' in production code - test\api_test.dart:8:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:12:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:14:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:30:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:31:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:34:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:38:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:39:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:40:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:41:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:45:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:51:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:56:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:58:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:63:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:65:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:70:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:72:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:77:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:79:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:84:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:86:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:91:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:93:9 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:97:5 - avoid_print
+   info - Use interpolation to compose strings and values - test\api_test.dart:97:11 - prefer_interpolation_to_compose_strings
+   info - Don't invoke 'print' in production code - test\api_test.dart:98:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:99:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:104:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:105:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:106:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:107:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:108:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\api_test.dart:109:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\comprehensive_test.dart:84:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\comprehensive_test.dart:85:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\diagnostic_test.dart:66:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\diagnostic_test.dart:67:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:7:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:12:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:23:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:28:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:55:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:62:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:65:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:84:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:87:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:89:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:90:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\endpoint_test.dart:93:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\final_test.dart:108:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\model_test.dart:67:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\model_test.dart:68:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:7:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:12:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:23:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:28:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:29:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:66:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:75:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:80:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:81:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:82:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:83:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:84:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:85:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:86:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:89:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:90:7 - avoid_print
+   info - Don't invoke 'print' in production code - test\simple_api_test.dart:94:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\validation_test.dart:86:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\validation_test.dart:87:3 - avoid_print
+
+flutter : 163 issues 
+found. (ran in 15.6s)
+At line:1 char:1
++ flutter analyze 2>&1 
+| Out-File -Encoding 
+utf8 
+C:\Flutterdev\projects 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (163 issues fo   
+ und. (ran in 15.6s    
+):String) [], Remo    
+teException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
